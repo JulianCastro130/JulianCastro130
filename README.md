@@ -1,28 +1,43 @@
 <h1 align="center">Hi 👋, I'm Julián Castro</h1>
-<h3 align="center">A passionate Full Stack Web Developer from Argentina</h3>
+<h3 align="center">Full Stack Web Developer from Argentina 🇦🇷</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=markish2000" alt="markish2000" /></a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/juli%C3%A1n-mar%C3%ADa-castro-b68778218/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:cococastro619@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://docs.google.com/document/d/1RSZ8KKXhSf6jGbscRx9UhS4Qw4945_MVlkKtfKwbaPI/edit"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://juliancastro130.github.io/PORTFOLIO/"><img src="https://img.shields.io/badge/Portfolio-121013?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+</p>
 
-- 🌱 I’m currently learning **TypeScript, React Native and MongoDB**
+## About me
 
+- 💻 I build web apps end to end with **React, Node.js and TypeScript**
+- 🌱 Currently deepening my skills in **TypeScript, React Native and MongoDB**
+- 💬 Ask me about **JavaScript and React**
+- ⚡ Fun fact: I'm always willing to learn new things and help those who need it
 
-- 💬 Ask me about **JavaScript and React Js**
+## 🚀 Featured projects
 
-- 📫 How to reach me **cococastro619@gmail.com**
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**react-app-api-rawg**](https://github.com/JulianCastro130/react-app-api-rawg) · [demo](https://react-app-api-rawg.vercel.app) | Video game explorer powered by the RAWG API | React |
+| [**battle-naval**](https://github.com/JulianCastro130/battle-naval) · [demo](https://battle-naval.vercel.app) | Browser naval battle game | JavaScript |
+| [**acrg**](https://github.com/JulianCastro130/acrg) · [demo](https://acrg.vercel.app) | Web app deployed on Vercel | JavaScript |
+| [**autodromo**](https://github.com/JulianCastro130/autodromo) · [demo](https://autodromo.vercel.app) | Racetrack landing page | HTML · CSS |
+| [**simple-crud-go**](https://github.com/JulianCastro130/simple-crud-go) | Basic CRUD API | Go |
 
-- 📄 My resume [https://docs.google.com/document/d/1RSZ8KKXhSf6jGbscRx9UhS4Qw4945_MVlkKtfKwbaPI/edit](https://docs.google.com/document/d/1RSZ8KKXhSf6jGbscRx9UhS4Qw4945_MVlkKtfKwbaPI/edit)
+## 🛠️ Tech stack
 
-- ⚡ Fun fact **I am always willing to learn new things and help those who need it.**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,redux,nodejs,express,html,css,sass,tailwind,bootstrap&perline=11" alt="Frontend and backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,jest,webpack,git,postman,figma,go&perline=11" alt="Data and tools" />
+</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/juli%C3%A1n-mar%C3%ADa-castro-b68778218/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="julian maria castro" height="30" width="40" /></a>
+## 📊 GitHub stats
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=JulianCastro130&show_icons=true&locale=en&layout=compact" alt="markish2000" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=JulianCastro130&show_icons=true&locale=en" alt="markish2000" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=JulianCastro130&" alt="markish2000" /></p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JulianCastro130&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=JulianCastro130&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=JulianCastro130&hide_border=true&theme=transparent" alt="GitHub streak" />
+</p>
