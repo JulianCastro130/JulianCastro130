@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Julián Castro</h1>
-<h3 align="center">MuleSoft Developer & RPA Specialist · Full Stack Web Developer · Buenos Aires, Argentina 🇦🇷</h3>
+<h3 align="center">MuleSoft Developer · Full Stack Web Developer · Buenos Aires, Argentina 🇦🇷</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juli%C3%A1n-mar%C3%ADa-castro-b68778218/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
